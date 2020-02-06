@@ -18,11 +18,19 @@
  |                    |*less power consumption||*||
  |                    |*Entertainment||*||
  |                    |*User friendly ||*||
+ |Height?|*Maximum height of table is 60cm|||*|
+
+## TOTAL
+1. **OBJECTIVES - 5**
+2. **FUNCTIONS - 10**
+3. ** OBJECTIVES - 4**
 
 # PROBLEM DEFINITION
-   Designing an PORTABLE decorative coffee table that is of MAXIMUM DURABILITY , LOW MAINTENANCE , ATTRACTIVE decorative
-   item. This decorative item has MORE BRIGHTNESS with colour full LIGHT EFFECTS. It is featured with an ADJUSTABLE              
-   BRIGHTNESS and ADJUSTABLE BACKGROUND AND REACTIVE COLOUR. It is supported with the SENSOR so that the wherever the 
-   object is placed the ight turns on. This beautiful decorative table is ENTERTAINING and USER FRIENDLY with 
-   LESS POWER CONSUMPTION. The size of this table is 8MM THICKNESS and 4CM WIDE per block. It should be completed within
-   4 MONTHS time while not costing more than 4000/-.
+   Designing an PORTABLE decorative coffee table that is of **MAXIMUM DURABILITY** , **LOW MAINTENANCE** , 
+**ATTRACTIVE** decorative
+   item. This decorative item has MORE BRIGHTNESS with colour full **LIGHT EFFECTS**.   
+It is featured with an **ADJUSTABLE BACKGROUND AND REACTIVE COLOUR**. It is supported with the SENSOR so that the wherever the 
+   object is placed the light turns on.
+This beautiful decorative table is **ENTERTAINING and USER FRIENDLY** with 
+   **LESS POWER CONSUMPTION**. The size of this table is 8MM THICKNESS and 4CM WIDE per block. It should be completed within
+   **4 MONTHS** time while not costing more than **4000/-**.
