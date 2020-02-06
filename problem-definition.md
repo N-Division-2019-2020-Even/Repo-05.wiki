@@ -22,8 +22,8 @@
 
 ## TOTAL
 1. **OBJECTIVES - 5**
-2. **FUNCTIONS - 10**
-3. ** OBJECTIVES - 4**
+2. **FUNCTIONS - 10** 
+3. **OBJECTIVES - 4**
 
 # PROBLEM DEFINITION
    Designing an PORTABLE decorative coffee table that is of **MAXIMUM DURABILITY** , **LOW MAINTENANCE** , 
