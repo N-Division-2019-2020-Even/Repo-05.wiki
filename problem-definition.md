@@ -5,25 +5,38 @@
  |                                          | *chargeable|*|||
  |                                          |*low maintenance|*|||
  |                                          |*Attractive|*|||
- |Features?|*more brightness||*||
- |         |*it should be able to fix anywhere||*||
- |         |*changing of colour||*||
+ |Features?|*changing of colour||*||
+||*sensor– where ever we place object the light should on||*||
  |Cost?|1,000-4,000/-|||*|
  |With in what time it should be done?|*4 months|||*|
- |volume?|*It should not cross 8mm thickness per block,* 4cm wide for each block.|||*|
- |Additional features?|*adjust the brightness||*||
- |                    |*Adjustable Background colour and reactive||*||
- |                    |*sensor– where ever we place object the light should on||*||
- |                    |*Wireless||*||
- |                    |*less power consumption||*||
- |                    |*Entertainment||*||
- |                    |*User friendly ||*||
- |Height?|*Maximum height of table is 60cm|||*|
+ |volume?|*approx of 10mm thickness per block|||*|
+||* each block of 8cm wide|||*|
+ |Additional features?|*variation of brightness||*||
+ |                    |*Adjustable Background colour||*||                 
+ |                    |*Wireless|*|||
+ |                    |*low power consumption|*|||
+ |                    |*Entertainment|*|||
+ |                    |*User friendly |*|||
+ |Height?|*Max height of table:60cm|||*|
 
 ## TOTAL
-1. **OBJECTIVES - 5**
-2. **FUNCTIONS - 10** 
-3. **OBJECTIVES - 4**
+1. **OBJECTIVES - 9**
+2. **FUNCTIONS - 4** 
+3. **CONSTRAINTS - 5**
+
+Objectives
+Portable
+Maximum Durability
+Chargeable
+Low maintenance
+Attractive
+Wireless
+Less power consumption
+Entertainment
+User friendly
+Function
+
+
 
 # PROBLEM DEFINITION
    Designing an PORTABLE decorative coffee table that is of **MAXIMUM DURABILITY** , **LOW MAINTENANCE** , 
