@@ -12,7 +12,7 @@
  |volume?|*approx of 10mm thickness per block|||*|
 ||* each block of 8cm wide|||*|
  |Additional features?|*variation of brightness||*||
- |                    |*Adjustable Background colour||*||                 
+ |                    |*Adjustment of colour||*||                 
  |                    |*Wireless|*|||
  |                    |*low power consumption|*|||
  |                    |*Entertainment|*|||
@@ -24,20 +24,27 @@
 2. **FUNCTIONS - 4** 
 3. **CONSTRAINTS - 5**
 
-Objectives
-Portable
-Maximum Durability
-Chargeable
-Low maintenance
-Attractive
-Wireless
-Less power consumption
-Entertainment
-User friendly
-Function
-
-
-
+## Objectives
+1. Portable
+2. Maximum Durability
+3. Chargeable
+4. Low maintenance
+5. Attractive
+6. Wireless
+7. Less power consumption
+8. Entertainment
+9. User friendly
+## Functions
+1. Variation of brightness
+2. Adjustment of colour
+3. Sensor– where ever we place object the light should on
+4. Changing of colour
+## Constraints
+1. Approx of 10mm thickness per block
+2. Each block of 8cm wide
+3. Cost:1,000-4,000/-
+4. Time:4 months
+5. Max height of table:60cm
 # PROBLEM DEFINITION
    Designing an PORTABLE decorative coffee table that is of **MAXIMUM DURABILITY** , **LOW MAINTENANCE** , 
 **ATTRACTIVE** decorative
