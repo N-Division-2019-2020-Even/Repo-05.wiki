@@ -36,18 +36,18 @@ The Best Concept selected is **Concept 4 **
 |1.|Portability|++|Comparatively less weight |
 ||Power consumption|-|More amount of power consumption due to lamp|
 ||Maintenance|+|Due to lack of delicate materials|
-||Entertainment|-||
-||Cost|-||
+||Entertainment|-|This table doesn't give any entertainment|
+||Cost|-|It has much mechanism,so it costs more|
 |2.|Portability|+|comparatively less weight|
 ||Power consumption|--|Due to presence of speakers |
-||Maintenance|-|Maintenance of speakers as it supports for CD player and USB cable|
+||Maintenance|-|Maintenance of speakers,as it supports for CD player and USB cable|
 ||Entertainment|++|speakers with user interface|
-||Cost|-||
-|3.|Portability|++|It is easily movable |
-||Power consumption|--|Presence of USB  |
-||Maintenance|-||
-||Entertainment|+||
-||Cost|-||
+||Cost|-|It has much mechanism,so it costs more|
+|3.|Portability|++|It is easily movable|
+||Power consumption|--|Presence of USB and cable|
+||Maintenance|-|It requires much maintenance due to drawer and cables|
+||Entertainment|+|By plugging in mobile phones or speakers|
+||Cost|-|It has much mechanism,so it costs more|
 |4.|Portability|Datum||
 ||Power consumption|Datum||
 ||Maintenance|Datum||
