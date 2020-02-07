@@ -12,7 +12,7 @@
  |volume?|*approx of 10mm thickness per block|||*|
 ||* each block of 8cm wide|||*|
  |Additional features?|*variation of brightness||*||
- |                    |*Adjustment of colour||*||                 
+ |                    |*Adjustment of Background colour||*||                 
  |                    |*Wireless|*|||
  |                    |*low power consumption|*|||
  |                    |*Entertainment|*|||
@@ -36,7 +36,7 @@
 9. User friendly
 ## Functions
 1. Variation of brightness
-2. Adjustment of colour
+2. Adjustment of Background colour
 3. Sensor– where ever we place object the light should on
 4. Changing of colour
 ## Constraints
@@ -46,11 +46,10 @@
 4. Time:4 months
 5. Max height of table:60cm
 # PROBLEM DEFINITION
-   Designing an PORTABLE decorative coffee table that is of **MAXIMUM DURABILITY** , **LOW MAINTENANCE** , 
-**ATTRACTIVE** decorative
-   item. This decorative item has MORE BRIGHTNESS with colour full **LIGHT EFFECTS**.   
-It is featured with an **ADJUSTABLE BACKGROUND AND REACTIVE COLOUR**. It is supported with the SENSOR so that the wherever the 
-   object is placed the light turns on.
+   Designing an **PORTABLE** decorative coffee table that is of **MAXIMUM DURABILITY** , **LOW MAINTENANCE** and
+**ATTRACTIVE** Decorative item. This decorative item has** MORE BRIGHTNESS **with colourful light effects.   
+It is featured with an **ADJUSTABLE BACKGROUND LIGHT COLOUR**. It is supported with the **SENSOR** so that it senses wherever the 
+   object is placed and turns light on.
 This beautiful decorative table is **ENTERTAINING and USER FRIENDLY** with 
-   **LESS POWER CONSUMPTION**. The size of this table is 8MM THICKNESS and 4CM WIDE per block. It should be completed within
+   **LESS POWER CONSUMPTION**. The size of this table is **8MM THICKNESS and 10CM WIDE** per block. It should be completed within
    **4 MONTHS** time while not costing more than **4000/-**.
