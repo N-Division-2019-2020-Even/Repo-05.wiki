@@ -7,7 +7,7 @@
  |                                          |*Attractive|*|||
  |Features?|*more brightness||*||
  |         |*it should be able to fix anywhere||*||
- |         |*light effects||*||
+ |         |*changing of colour||*||
  |Cost?|1,000-4,000/-|||*|
  |With in what time it should be done?|*4 months|||*|
  |volume?|*It should not cross 8mm thickness per block,* 4cm wide for each block.|||*|
