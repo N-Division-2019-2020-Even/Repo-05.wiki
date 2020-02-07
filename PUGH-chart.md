@@ -27,7 +27,7 @@
 |- Score||-21|-25|-25|0|
 |Total||-10|-6|-11|0|
 
-The Best Concept selected is____Concept 4________________ 
+The Best Concept selected is **Concept 4 **
 
 ## Justifications
 
