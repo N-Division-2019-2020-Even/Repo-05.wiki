@@ -6,7 +6,7 @@
  |                                          |*low maintenance|*|||
  |                                          |*Attractive|*|||
  |Features?|*changing of colour||*||
-||*sensor– where ever we place object the light should on||*||
+||*sensing– where ever we place object the light should on||*||
  |Cost?|1,000-4,000/-|||*|
  |With in what time it should be done?|*4 months|||*|
  |volume?|*approx of 10mm thickness per block|||*|
@@ -37,7 +37,7 @@
 ## Functions
 1. Variation of brightness
 2. Adjustment of Background colour
-3. Sensor– where ever we place object the light should on
+3. Sensing– where ever we place object the light should on
 4. Changing of colour
 ## Constraints
 1. Approx of 10mm thickness per block
