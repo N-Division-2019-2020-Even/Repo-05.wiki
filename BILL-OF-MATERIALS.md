@@ -8,3 +8,4 @@
 |6|Jumper wires|-|||-|
 |7|Aurdino|-|mega2560|1|||
 |8|Battery |-||||1|-|
+|9|Bluetooth module|-||||||
