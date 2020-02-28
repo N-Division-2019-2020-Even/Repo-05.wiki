@@ -2,9 +2,10 @@
 |----|-----|----|----|----|----|
 |1|Table stand|Foam sheet|height-20cm|4|-|
 |2|Top of the table|glass||1|-|
-|3|Wires|-||30|-|
-|4|IR-sensors|-||25|-|
-|5|LED strips|-|||-|
-|6|Jumper wires|-|||-|
-|7|Aurdino|-|mega2560|1|||
-|8|Battery |-||||1|-|
+|3|Blocks|Foam sheet|8cm*8cm|3|-|
+|4|Wires|-||30|-|
+|5|IR-sensors|-||25|-|
+|6|LED strips|-|||-|
+|7|Jumper wires|-|||-|
+|8|Aurdino|-|mega2560|1|||
+|9|Battery |-||||1|-|
