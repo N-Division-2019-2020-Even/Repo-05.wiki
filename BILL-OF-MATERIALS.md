@@ -6,11 +6,9 @@
 |4|Circuit board|MDF Board sheet|43cm*43cm|1|-|
 ||||thickness-1mm||||
 |5|Blocks|Foam sheet|8cm*8cm|4|-|
-|6|Wires|-||50|-|
+|6|Single core Wires|-||50 strands|-|
 |7|IR-sensors|-|Detecting range-2cm|25|-|
 |8|LED strips|Addressable LED strips |5cm LED strips with 5mm of insulation at their ends|25|-|
-||||WS2812B||-|
 |9|Jumper wires|-||50|-|
 |10|Micro controller|Arduino mega|AT2560|1||-|
-|11|Battery |-|HW-9v|1||-|
-|12|Bluetooth module|-|HC-05|1|-|
+|11|Bluetooth module|-|HC-05|1|-|
