@@ -44,14 +44,14 @@
 
 |Sensing Unit|Light Unit|
 |------|-----|
-|Material Interaction||
-|Data Interaction||
-|Spatial Interaction||
+|Material Interaction|Housed in the model|
+|Data Interaction|light colour changes if a object is sensed
+|Spatial Interaction|Mounted on MDF Circuit board|
 
 |Light Unit|Sensing Unit|
 |------|-----|
-|Material Interaction||
+|Material Interaction|Housed in the model|
 |Data Interaction|:heavy_minus_sign:|
-|Spatial Interaction||
+|Spatial Interaction|Mounted on MDF Circuit board|
 
 
